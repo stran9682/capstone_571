@@ -1,0 +1,2 @@
+model,accuracy,macro_f1
+Random Forest,0.8863636363636364,0.8860582163440068
