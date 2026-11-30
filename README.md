@@ -35,4 +35,6 @@ William Burket: Set up initial project folder and parts of files (such as README
 
 Michael Gubler: Built random forest script. Created random forest model and showcase results and figures to indicate model's effectivness.
 
+Alex Meehan: Build SVM model
+
 Sebastian Tran: Built decision tree model.
