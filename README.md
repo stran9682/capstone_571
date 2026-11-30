@@ -12,11 +12,23 @@ There were two datasets in the zip folder. We used the dataset StressLevelDatase
 One row is a result of a full survey for each student. 
 
 
-## How to run
+## Setup
+```bash
+# Create and activate a virtual environment
+python -m venv .venv
+source .venv/bin/activate        # macOS/Linux
+venv\Scripts\activate           # Windows
 
+# Install dependencies
+pip install -r requirements.txt
+```
 
-## Files
+## Running the Program
 
+```bash
+# Open the notebook
+jupyter notebook main.ipynb
+```
 
 ## Who did what
 William Burket: Set up initial project folder and parts of files (such as README and powerpoint), used sqlite3 to prepare intial data, did intro to the topic and the question.
