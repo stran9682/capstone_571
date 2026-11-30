@@ -1,0 +1,2 @@
+max_depth,max_features,min_samples_leaf,min_samples_split,splitter,cv_macro_f1
+,sqrt,1,2,best,0.8912086615499056

@@ -1,0 +1,11 @@
+Best params: {'max_depth': None, 'max_features': 'sqrt', 'min_samples_leaf': 1, 'min_samples_split': 2, 'splitter': 'best'}
+
+              precision    recall  f1-score   support
+
+     Low (0)       0.94      0.84      0.89        74
+  Medium (1)       0.85      0.92      0.88        72
+    High (2)       0.87      0.89      0.88        74
+
+    accuracy                           0.88       220
+   macro avg       0.88      0.88      0.88       220
+weighted avg       0.89      0.88      0.88       220

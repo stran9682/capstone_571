@@ -22,3 +22,5 @@ One row is a result of a full survey for each student.
 William Burket: Set up initial project folder and parts of files (such as README and powerpoint), used sqlite3 to prepare intial data, did intro to the topic and the question.
 
 Michael Gubler: Built random forest script. Created random forest model and showcase results and figures to indicate model's effectivness.
+
+Sebastian Tran: Built decision tree model.
